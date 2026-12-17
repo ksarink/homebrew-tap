@@ -1,6 +1,6 @@
 cask "parley" do
-  version "0.1.2"
-  sha256 "7bbd4f838db2dd4e1d0cdae3a877ca419a638c82d83d958146719182087c23d9"
+  version "0.2.0"
+  sha256 "52e03cfaac1134c2c29da0ceb46f7735b8e1fa710d8c16da6b7a8bd31dd416ea"
 
   url "https://github.com/ksarink/parley/releases/download/v#{version}/Parley-#{version}.zip"
   name "Parley"
